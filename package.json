@@ -1,0 +1,15 @@
+{
+  "name": "minisql",
+  "version": "1.0.0",
+  "description": "A small relational database engine in plain JavaScript: SQL parser, query planner, indexes, joins, aggregates and transactions.",
+  "main": "minisql.js",
+  "bin": { "minisql": "repl.js" },
+  "scripts": {
+    "test": "node --test",
+    "start": "node repl.js",
+    "bench": "node bench.js"
+  },
+  "keywords": ["sql", "database", "parser", "query-planner", "educational"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
